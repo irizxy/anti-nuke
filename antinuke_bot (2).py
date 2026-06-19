@@ -13,7 +13,7 @@ from collections import defaultdict
 
 # ── Config — EDIT THIS SECTION ───────────────────────────────────────────────
 
-BOT_TOKEN = "MTUxNjgyMTQyODY2ODczMTYxMg.GNOZW_.mRU0gF13K49YyeZyf3wt0PgMdtJjtV6fhxXqgk"
+BOT_TOKEN = "MTUxNjgyMTQyODY2ODczMTYxMg.GqmYT0.UClrcrROLlV7tobQqfkevI55X1--EsdPLilFyE"
 
 GUILD_ID = 1517328651618881536  # Replace with your server (guild) ID
 
@@ -24,7 +24,7 @@ OWNER_IDS = {
     1067832051669143612,   # Owner 3 — replace with real ID
 }
 
-LOG_CHANNEL_ID = 000000000000000000  # Replace with your log channel ID
+LOG_CHANNEL_ID = 1517594169625940169  # Replace with your log channel ID
 
 # Thresholds: (max_actions, within_seconds)
 THRESHOLDS = {
